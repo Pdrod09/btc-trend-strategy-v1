@@ -14,5 +14,5 @@
 | 5 | Etapa 5 | Walk-forward principal e benchmarks | `scripts/run_etapa5.py`, `outputs/etapa5/*` | Pausa + profundidade | **CONCLUÍDA** |
 | 6 | Etapa 6 | Análises secundárias *ceteris paribus* + altcoins + exploratórios | `scripts/run_etapa6.py`, `outputs/etapa6/*`, `registro_de_testes.csv` (81 execuções) | Pausa + profundidade | **CONCLUÍDA** |
 | 7 | Etapa 7 | Inferência estatística (NW, Bootstrap, SPA, DSR) | `scripts/run_etapa7.py`, `outputs/etapa7/*`, validação `statsmodels` (`~1e-19`) | Pausa + profundidade | **CONCLUÍDA** |
-| 8 | Etapa 8 | Gráficos PNG e `relatorio.pdf` em português UTF-8 | `outputs/figuras/fig1..8.png`, `tabela_unica_metricas.csv`, `relatorio.pdf` (1,39 MB) | Pausa + profundidade | **CONCLUÍDA** |
-| 9 | Etapa 9 | Paper trading condicional (`WF_CruzamentoPuro_VT40_015` **EXPLORATÓRIA**) | `paper_trading/` + teste de reprodução + agendamento | Pausa final | Pendente |
+| 8 | Etapa 8 | Gráficos PNG e `relatorio.pdf` em português UTF-8 | `outputs/figuras/fig1..8.png`, `tabela_unica_metricas.csv`, `relatorio.pdf` | Corrigido e validado | **CONCLUÍDA** |
+| 9 | Etapa 9 | Paper trading condicional (`WF_CruzamentoPuro_VT40_015` **EXPLORATÓRIA**) | `paper_trading/`, `tests/test_paper_trading.py` (35/35 testes passaram) | **Concluída** | **CONCLUÍDA** |

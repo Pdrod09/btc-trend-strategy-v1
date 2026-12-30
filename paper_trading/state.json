@@ -1,0 +1,15 @@
+{
+  "modelo": "WF_CruzamentoPuro_VT40_015",
+  "classificacao": "EXPLORATORIA",
+  "ultima_data_processada": "2026-12-28",
+  "ultima_reotimizacao": "2026-04-07",
+  "mmc": 20,
+  "mml": 30,
+  "sharpe_treino_ultimo_par": 0.956678,
+  "estado_decisao": 0,
+  "estado_execucao": 0,
+  "peso_atual": 0.0,
+  "capital_virtual": 100000.0,
+  "capital_virtual_inicial": 100000.0,
+  "ordem_pendente": null
+}

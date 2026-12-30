@@ -1,0 +1,45 @@
+# Paper Trading Configuration — WF_CruzamentoPuro_VT40_015
+# ATENÇÃO: CLASSIFICAÇÃO EXPLORATÓRIA
+# O modelo principal (com confirmação de direção) NÃO superou os 3 benchmarks no OOS.
+# Esta variante secundária superou numericamente BTC B&H (0,636), S&P 500 TR (0,661) e
+# BTC VT40 sem sinal (0,532) com Sharpe líquido de 0,766 (+0,235 vs. VT40), porém SEM
+# significância estatística (todos os IC 90% do bootstrap cruzam zero; DSR(N=81) = 0,641).
+# PROIBIDO enviar ordens reais, usar dinheiro real ou configurar chaves de API de negociação.
+
+modelo:
+  nome: "WF_CruzamentoPuro_VT40_015"
+  classificacao: "EXPLORATORIA"
+  ticker: "BTC-USD"
+  benchmark_sp500: "^SP500TR"
+  taxa_livre_risco: "DTB3"
+
+parametros:
+  mmc_inicial: 20
+  mml_inicial: 30
+  tipo_media: "sma"
+  com_direcao: false          # cruzamento puro (apenas s_t)
+  persistente_3d: false
+  intervalo_decisao: 3
+  data_ancora_ciclo: "2015-04-07"
+  offset_ciclo: 0
+  lag_execucao: 1             # decisão em t, execução no fechamento de t+1
+  metodo_tamanho: "vt"
+  vol_alvo: 0.40
+  janela_vol: 30
+  custo_one_way: 0.0015       # 0,15% sobre |Δw|
+
+walk_forward:
+  anos_treino: 3
+  mes_reotimizacao: 4
+  dia_reotimizacao: 7
+  ultima_reotimizacao: "2026-04-07"
+  proxima_reotimizacao: "2027-04-07"
+  sharpe_treino_ultimo_par: 0.956678
+
+estado_inicial:
+  data_base: "2026-12-28"     # fim do backtest congelado
+  estado_decisao: 0           # 0 = caixa, 1 = comprado
+  estado_execucao: 0          # 0 = caixa, 1 = comprado
+  peso_atual: 0.0
+  capital_virtual_inicial: 100000.0
+  ordem_pendente: null
