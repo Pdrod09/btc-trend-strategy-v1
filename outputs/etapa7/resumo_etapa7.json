@@ -1,0 +1,256 @@
+{
+  "validacao_cruzada_statsmodels_nw": {
+    "alfa_diario_sm": 0.0001258056068422181,
+    "se_alfa_sm": 0.00034724196557638304,
+    "diff_alfa": 8.402566836762659e-19,
+    "diff_se": 1.6263032587282567e-19,
+    "ok": true
+  },
+  "vereditos": {
+    "H1": {
+      "descricao": "Alfa OOS positivo vs BTC (NW 1994, unilateral, p < 0,05)",
+      "alfa_anualizado": 0.031703012924239174,
+      "beta": 0.4181121883011546,
+      "t_alfa": 0.3622995470417741,
+      "p_unilateral": 0.35858157688800585,
+      "lags_nw": 11,
+      "aprovada": false
+    },
+    "H2": {
+      "descricao": "MaxDD OOS menor que BTC com mesma exposição média (rebal S&P 500)",
+      "max_dd_wf": -0.5497728425878257,
+      "max_dd_btc_exp_media": -0.4374400501025263,
+      "aprovada": false
+    },
+    "H3": {
+      "descricao": ">= 20 dos 30 pares com alfa > 0 no OOS",
+      "oos_alfa_pos": 26,
+      "oos_p_lt_005": 2,
+      "full_alfa_pos": 29,
+      "full_p_lt_005": 10,
+      "aprovada": true
+    },
+    "H4": {
+      "descricao": "Confirmação melhora Sharpe vs cruzamento puro (IC 90% inf > 0)",
+      "diff_sharpe": -0.199422048499458,
+      "ic90": [
+        -0.6136045565170556,
+        0.21884530680534073
+      ],
+      "ic95": [
+        -0.6909005147236166,
+        0.30492521547657614
+      ],
+      "b_medio": 2.4042222419010106,
+      "aprovada": false
+    }
+  },
+  "bootstrap_comparacoes": {
+    "H4_Principal_menos_CruzamentoPuro": {
+      "sharpe_a": 0.5668837614219758,
+      "sharpe_b": 0.7663058099214338,
+      "diff_observada": -0.199422048499458,
+      "ic90": [
+        -0.6136045565170556,
+        0.21884530680534073
+      ],
+      "ic95": [
+        -0.6909005147236166,
+        0.30492521547657614
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.7891,
+      "b_medio": 2.4042222419010106,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "WF_Principal_menos_BTC_VT40": {
+      "sharpe_a": 0.5668837614219758,
+      "sharpe_b": 0.5316418937341396,
+      "diff_observada": 0.035241867687836215,
+      "ic90": [
+        -0.3528706962118447,
+        0.43077249824388514
+      ],
+      "ic95": [
+        -0.4243813512663622,
+        0.507637994996365
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.4463,
+      "b_medio": 2.7712504835374356,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "WF_Principal_menos_BTC_BH": {
+      "sharpe_a": 0.5668837614219758,
+      "sharpe_b": 0.6362332755009373,
+      "diff_observada": -0.0693495140789615,
+      "ic90": [
+        -0.5088856862138373,
+        0.37416640225099423
+      ],
+      "ic95": [
+        -0.5910056175393238,
+        0.46137556472959756
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.5861,
+      "b_medio": 20.0,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "CruzamentoPuro_menos_BTC_VT40": {
+      "sharpe_a": 0.7663058099214338,
+      "sharpe_b": 0.5316418937341396,
+      "diff_observada": 0.2346639161872942,
+      "ic90": [
+        -0.1931600543931832,
+        0.6578938350797998
+      ],
+      "ic95": [
+        -0.27451378939286425,
+        0.7362804578701839
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.1807,
+      "b_medio": 2.432726049168533,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "CruzamentoPuro_menos_BTC_BH": {
+      "sharpe_a": 0.7663058099214338,
+      "sharpe_b": 0.6362332755009373,
+      "diff_observada": 0.1300725344204965,
+      "ic90": [
+        -0.30250618149065794,
+        0.5626360326763701
+      ],
+      "ic95": [
+        -0.38344737395470213,
+        0.6562167170988042
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.3158,
+      "b_medio": 1.3221073653678104,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "CruzamentoPuro_menos_SP500": {
+      "sharpe_a": 0.7663058099214338,
+      "sharpe_b": 0.6608428983277033,
+      "diff_observada": 0.10546291159373056,
+      "ic90": [
+        -0.6246951725451777,
+        0.8026802921981835
+      ],
+      "ic95": [
+        -0.7675537499965035,
+        0.9408786373575926
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.396,
+      "b_medio": 3.1709676921130936,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "Ensemble_menos_BTC_VT40": {
+      "sharpe_a": 0.6945713721034913,
+      "sharpe_b": 0.5316418937341396,
+      "diff_observada": 0.16292947836935168,
+      "ic90": [
+        -0.16278488917812078,
+        0.48531051748741133
+      ],
+      "ic95": [
+        -0.22495393406082972,
+        0.5555230579877032
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.2037,
+      "b_medio": 2.19847798109499,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "Ensemble_menos_BTC_BH": {
+      "sharpe_a": 0.6945713721034913,
+      "sharpe_b": 0.6362332755009373,
+      "diff_observada": 0.05833809660255396,
+      "ic90": [
+        -0.29122807156166836,
+        0.40633034687768005
+      ],
+      "ic95": [
+        -0.36396219478255815,
+        0.4762014346207221
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.391,
+      "b_medio": 1.9880799935341227,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    },
+    "Ensemble_menos_SP500": {
+      "sharpe_a": 0.6945713721034913,
+      "sharpe_b": 0.6608428983277033,
+      "diff_observada": 0.033728473775788026,
+      "ic90": [
+        -0.657116421841431,
+        0.7039125940888449
+      ],
+      "ic95": [
+        -0.8015781471785304,
+        0.8339179659968193
+      ],
+      "h4_aprovada": false,
+      "p_unilateral_centrado": 0.4557,
+      "b_medio": 3.076615612815972,
+      "n_reps": 10000,
+      "seed": 42,
+      "n_obs": 2192
+    }
+  },
+  "spa_vs_btc_vt40": {
+    "t_spa": 0.7992333370657814,
+    "p_consistent": 0.5314,
+    "p_lower": 0.4083,
+    "p_upper": 0.5314,
+    "melhor_modelo": "Par_5_30",
+    "b_medio": 20.0,
+    "n_modelos": 30,
+    "n_obs": 2192
+  },
+  "spa_vs_caixa_dtb3": {
+    "t_spa": 2.57171548266328,
+    "p_consistent": 0.0124,
+    "p_lower": 0.0124,
+    "p_upper": 0.0124,
+    "melhor_modelo": "Par_5_30",
+    "b_medio": 1.4448427424877504,
+    "n_modelos": 30,
+    "n_obs": 2192
+  },
+  "n_efetivo_painel_btc_oos": {
+    "n_bruto": 47,
+    "n_ativas": 47,
+    "n_efetivo": 1.6398797918015215,
+    "rho_medio": 0.7687832982330948
+  },
+  "n_efetivo_30_pares_oos": {
+    "n_bruto": 30,
+    "n_ativas": 30,
+    "n_efetivo": 1.6100840190582841,
+    "rho_medio": 0.7700421828652891
+  },
+  "var_sharpes_total_por_pregao": 0.0002755604274969374,
+  "var_sharpes_btc_oos_por_pregao": 7.837195286006974e-05,
+  "n_bruto_registro": 81
+}

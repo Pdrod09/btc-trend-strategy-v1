@@ -1,16 +1,18 @@
 # Project State — Medias_Bitcoin2026
 
 ## Posição Atual
-- **Fase atual**: **Fase 6 concluída (`81` execuções registradas em `registro_de_testes.csv`)** → aguardando confirmação para iniciar **Fase 7 (Estatística)**.
+- **Fase atual**: **Fase 7 concluída** (validação cruzada NW vs `statsmodels` com erro `< 1e-18`) → aguardando confirmação para iniciar **Fase 8 (8 gráficos PNG + `relatorio.pdf` em português UTF-8)**.
 - **Repositório**: `https://github.com/Pdrod09/btc-trend-strategy-v1` (público, `origin` configurado).
 - **Última atualização**: 2026-12-29
 
-## Achados-Chave da Etapa 6 (OOS)
-- `WF_Principal_VT40_015`: Sharpe `0,567` (CAGR `17,67%`, MaxDD `-54,98%`).
-- `WF_CruzamentoPuro_VT40_015`: Sharpe **`0,766`** (CAGR `24,90%`, MaxDD `-60,79%`, 108 ops, arrasto `2,10 p.p.`).
-- `Ensemble_30Pares_VT40_015`: Sharpe **`0,695`** (CAGR `20,25%`, MaxDD **`-40,88%`**, arrasto `0,92 p.p.`).
-- `WF_CorteFixo_VT40_015`: par `15/50`, Sharpe `0,538`.
-- `WF_EMA_VT40_015`: `0,426`; `WF_Persistente3d`: `0,495`; `WF_Fixo100`: `0,492`; `Kelly 0,25/0,50`: `0,331`/`0,443`.
-- Altcoins sem reotimizar: `ETH 0,406`, `XRP 0,279`, `LTC 0,171`.
-- Exploratórios: `Lag=2` derruba Sharpe para `0,308`; `VolTarget 20–60%`: `0,615 / 0,497 / 0,567 / 0,592 / 0,650`.
-- **Critério paper trading**: modelo principal **não** passou; **2 variantes secundárias** passaram (`WF_CruzamentoPuro_VT40_015` com `+0,235` vs. VT40 e `Ensemble_30Pares_VT40_015` com `+0,163` vs. VT40) → candidata **`WF_CruzamentoPuro_VT40_015` marcada como EXPLORATÓRIA** (a confirmar significância na Etapa 7).
+## Vereditos Formais (OOS `2018-04-07` a `2026-12-28`)
+- **H1 — REJEITADA**: alfa anualizado `+3,17%`, `beta = 0,418`, `t = 0,362`, `p_uni = 0,359` (`lags_nw = 11`).
+- **H2 — REJEITADA**: MaxDD `-54,98%` vs. `-43,74%` (`BTC_ExpMedia_RebalSP500_0`).
+- **H3 — APROVADA**: **`26/30`** pares com alfa > 0 no OOS (**`2/30`** com `p < 0,05`); completo (informativo): **`29/30`** (**`10/30`** com `p < 0,05`).
+- **H4 — REJEITADA**: `ΔSharpe = -0,199`, `IC 90% = [-0,614, +0,219]` (`b = 2,4`).
+- **SPA de Hansen (30 pares, B=10.000)**: vs `BTC_VT40` `p_consistent = 0,531` (`T = 0,799`); vs `DTB3` `p_consistent = 0,012` (`T = 2,572`).
+- **DSR**:
+  - `WF_Principal_VT40_015`: `N=81 → 0,407`, `N_eff=1,64 → 0,938` (curtose bruta `24,04`).
+  - `WF_CruzamentoPuro_VT40_015`: `N=81 → 0,641`, `N_eff=1,64 → 0,985` (curtose bruta `19,10`).
+  - `Ensemble_30Pares_VT40_015`: `N=81 → 0,557`, `N_eff=1,64 → 0,975` (curtose bruta `15,95`).
+- **Paper trading (Etapa 9)**: `WF_CruzamentoPuro_VT40_015` atende ao critério numérico (`0,766` > todos os 3 benchmarks), porém **não é estatisticamente significativa** (todos os IC 90% cruzam zero) → será gerada marcada como **EXPLORATÓRIA**.
