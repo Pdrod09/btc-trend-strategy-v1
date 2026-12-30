@@ -10,7 +10,7 @@
 | 1 | Etapa 1 | Repo GitHub, `.venv`, coleta e auditoria de dados | `data/raw/*`, `src/dados.py`, `audit_manifest.json` | Pausa + profundidade | **CONCLUÍDA** |
 | 2 | Etapa 2 | Registro da especificação congelada | `especificacao.md` (datada, antes de resultados) | Pausa + profundidade | **CONCLUÍDA** |
 | 3 | Etapa 3 | Implementação modular (`codebase-design` + `ponytail`) | `src/{dados,sinais,posicao,backtest,metricas,estatistica}.py`, `requirements.txt`, `README.md` | Pausa + profundidade | **CONCLUÍDA** |
-| 4 | Etapa 4 | Testes automatizados de causalidade, custos e bootstrap | `tests/test_*.py` com cobertura >= 80% | **STOP obrigatório** | Pendente |
+| 4 | Etapa 4 | Testes automatizados de causalidade, custos e bootstrap | `tests/test_*.py` (**32/32 passaram, 91% cobertura**) | **STOP obrigatório (aguardando aprovação)** | **CONCLUÍDA** |
 | 5 | Etapa 5 | Walk-forward principal e benchmarks | Saídas do WF principal, métricas brutas/líquidas | Pausa + profundidade | Pendente |
 | 6 | Etapa 6 | Análises secundárias *ceteris paribus* + altcoins + exploratórios | Variantes + `registro_de_testes.csv` | Pausa + profundidade | Pendente |
 | 7 | Etapa 7 | Inferência estatística (NW, Bootstrap, SPA, DSR) | Tabelas estatísticas e matrizes `MMc × MMl` | Pausa + profundidade | Pendente |

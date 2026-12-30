@@ -296,11 +296,14 @@ def teste_spa_hansen(
     t_spa = float(max(0.0, np.max(t_vals)))
     melhor_idx = int(np.argmax(t_vals))
 
-    # Centralizações de Hansen (2005): consistente, inferior (liberal) e superior (RC).
+    # Centralizações de Hansen (2005) sob H0: E[d_k] <= 0.
+    # - Consistente (p_consistent): mantém d_bar < 0 se t_k < -sqrt(2 log log T); zera demais.
+    # - Inferior / liberal (p_lower): mantém todo d_bar < 0; zera d_bar >= 0.
+    # - Superior / conservador (p_upper, Reality Check): zera todos.
     limiar = float(np.sqrt(2.0 * np.log(max(np.log(t), 1.0001))))
-    mu_c = np.where(t_vals >= -limiar, d_bar, 0.0)
-    mu_l = np.maximum(0.0, d_bar)
-    mu_u = d_bar
+    mu_c = np.where(t_vals < -limiar, d_bar, 0.0)
+    mu_l = np.minimum(0.0, d_bar)
+    mu_u = np.zeros_like(d_bar)
 
     b_use = bloco_otimo_politis_white(d[:, melhor_idx]) if b_medio is None else float(b_medio)
     rng = np.random.default_rng(seed)

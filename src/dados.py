@@ -107,7 +107,8 @@ def salvar_bruto(df: pd.DataFrame, simbolo: str, raw_dir: Path = RAW_DIR) -> tup
     """Salva DataFrame bruto em CSV UTF-8 e retorna (caminho, sha256)."""
     raw_dir.mkdir(parents=True, exist_ok=True)
     path = raw_dir / _nome_arquivo_serie(simbolo)
-    df.to_csv(path, index=True, date_format="%Y-%m-%d")
+    out = _normalizar_indice_data(df)
+    out.to_csv(path, index=True, date_format="%Y-%m-%d")
     sha = hashlib.sha256(path.read_bytes()).hexdigest()
     return path, sha
 

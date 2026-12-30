@@ -67,7 +67,7 @@ def peso_kelly_no_indice(
         return 0.0
 
     var = float(np.var(rets, ddof=1))
-    if not np.isfinite(var) or var <= 0.0:
+    if not np.isfinite(var) or var <= 1e-12:
         return 0.0
 
     mu = float(np.mean(rets))
