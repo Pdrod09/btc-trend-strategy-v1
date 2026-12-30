@@ -1,0 +1,133 @@
+{
+  "janelas": [
+    {
+      "janela": 1,
+      "treino_inicio": "2015-04-07",
+      "treino_fim": "2018-04-06",
+      "oos_inicio": "2018-04-07",
+      "oos_fim": "2019-04-06",
+      "mmc": 5,
+      "mml": 20,
+      "sharpe_treino": 2.28782555549192
+    },
+    {
+      "janela": 2,
+      "treino_inicio": "2016-04-07",
+      "treino_fim": "2019-04-06",
+      "oos_inicio": "2019-04-07",
+      "oos_fim": "2020-04-06",
+      "mmc": 50,
+      "mml": 100,
+      "sharpe_treino": 2.2216972437009757
+    },
+    {
+      "janela": 3,
+      "treino_inicio": "2017-04-07",
+      "treino_fim": "2020-04-06",
+      "oos_inicio": "2020-04-07",
+      "oos_fim": "2021-04-06",
+      "mmc": 15,
+      "mml": 50,
+      "sharpe_treino": 1.8384816423387131
+    },
+    {
+      "janela": 4,
+      "treino_inicio": "2018-04-07",
+      "treino_fim": "2021-04-06",
+      "oos_inicio": "2021-04-07",
+      "oos_fim": "2022-04-06",
+      "mmc": 10,
+      "mml": 30,
+      "sharpe_treino": 1.882905592997709
+    },
+    {
+      "janela": 5,
+      "treino_inicio": "2019-04-07",
+      "treino_fim": "2022-04-06",
+      "oos_inicio": "2022-04-07",
+      "oos_fim": "2023-04-06",
+      "mmc": 5,
+      "mml": 30,
+      "sharpe_treino": 1.7366794387126903
+    },
+    {
+      "janela": 6,
+      "treino_inicio": "2020-04-07",
+      "treino_fim": "2023-04-06",
+      "oos_inicio": "2023-04-07",
+      "oos_fim": "2024-04-06",
+      "mmc": 5,
+      "mml": 30,
+      "sharpe_treino": 1.3187615960309245
+    },
+    {
+      "janela": 7,
+      "treino_inicio": "2021-04-07",
+      "treino_fim": "2024-04-06",
+      "oos_inicio": "2024-04-07",
+      "oos_fim": "2025-04-06",
+      "mmc": 50,
+      "mml": 200,
+      "sharpe_treino": 0.5996293510545672
+    },
+    {
+      "janela": 8,
+      "treino_inicio": "2022-04-07",
+      "treino_fim": "2025-04-06",
+      "oos_inicio": "2025-04-07",
+      "oos_fim": "2026-04-06",
+      "mmc": 30,
+      "mml": 200,
+      "sharpe_treino": 1.0730408370015798
+    },
+    {
+      "janela": 9,
+      "treino_inicio": "2023-04-07",
+      "treino_fim": "2026-04-06",
+      "oos_inicio": "2026-04-07",
+      "oos_fim": "2026-12-28",
+      "mmc": 30,
+      "mml": 200,
+      "sharpe_treino": 0.8988448674719414
+    }
+  ],
+  "nota_drift_exp_media": {
+    "peso_inicial_constante": 0.44043286440965845,
+    "peso_final_com_drift": 0.817657558132386,
+    "cagr_drift_bh": 0.16875695484997877,
+    "max_dd_drift_bh": -0.6748688427583591,
+    "sharpe_drift_bh": 0.514924823507325
+  },
+  "retornos_anuais_wf_liq": {
+    "2018*": -0.1162,
+    "2019": 0.9402,
+    "2020": 0.3299,
+    "2021": 0.3944,
+    "2022": -0.3523,
+    "2023": 0.7708,
+    "2024": 0.6245,
+    "2025": -0.1101,
+    "2026*": -0.2163
+  },
+  "retornos_anuais_btc_bh": {
+    "2018*": -0.436,
+    "2019": 0.922,
+    "2020": 3.0316,
+    "2021": 0.5967,
+    "2022": -0.6427,
+    "2023": 1.5542,
+    "2024": 1.2105,
+    "2025": -0.0634,
+    "2026*": -0.4405
+  },
+  "h2_preliminar_mdd_menor_que_exp_media": false,
+  "alerta_sharpe_maior_que_2": false,
+  "wf_principal_supera_3_benchmarks_criterio_pt": false,
+  "ultimo_estado_wf": {
+    "data": "2026-12-28",
+    "mmc": 30,
+    "mml": 200,
+    "estado": 0,
+    "peso_fim": 0.0
+  }
+}
