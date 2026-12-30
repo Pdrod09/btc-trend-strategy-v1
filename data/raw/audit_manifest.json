@@ -1,0 +1,279 @@
+{
+  "coletado_em_utc": "2026-12-30T01:50:03.177041+00:00",
+  "ultimo_candle_utc_fechado_esperado": "2026-12-29",
+  "data_inicio_solicitada": "2014-09-01",
+  "series": {
+    "BTC-USD": {
+      "simbolo": "BTC-USD",
+      "tipo": "preco",
+      "inicio": "2014-09-17",
+      "fim": "2026-12-28",
+      "n_linhas": 4486,
+      "duplicatas_indice": 0,
+      "nans_valor": 0,
+      "precos_nao_positivos": 0,
+      "lacunas_dias_corridos": 0,
+      "exemplos_lacunas": [],
+      "high_menor_que_low": 0,
+      "close_fora_hl": 0,
+      "limiar_salto_pct": 30.0,
+      "n_saltos_extremos": 1,
+      "maiores_saltos": [
+        {
+          "data": "2020-03-12",
+          "retorno_pct": -37.17
+        }
+      ],
+      "primeira_data_indicadores_completos": "2015-04-07",
+      "arquivo": "data/raw/btc_usd.csv",
+      "sha256": "dc81d8a6cea1e65404bb49d02b0740a8d7f6785925e0db7175a6ec112433b9fd"
+    },
+    "ETH-USD": {
+      "simbolo": "ETH-USD",
+      "tipo": "preco",
+      "inicio": "2017-11-09",
+      "fim": "2026-12-28",
+      "n_linhas": 3337,
+      "duplicatas_indice": 0,
+      "nans_valor": 0,
+      "precos_nao_positivos": 0,
+      "lacunas_dias_corridos": 0,
+      "exemplos_lacunas": [],
+      "high_menor_que_low": 0,
+      "close_fora_hl": 0,
+      "limiar_salto_pct": 30.0,
+      "n_saltos_extremos": 1,
+      "maiores_saltos": [
+        {
+          "data": "2020-03-12",
+          "retorno_pct": -42.35
+        }
+      ],
+      "primeira_data_indicadores_completos": "2018-05-30",
+      "arquivo": "data/raw/eth_usd.csv",
+      "sha256": "bed6e5f1778df560c39c2abc7ee41e180f44662a3663d48124317663179f4a86"
+    },
+    "XRP-USD": {
+      "simbolo": "XRP-USD",
+      "tipo": "preco",
+      "inicio": "2017-11-09",
+      "fim": "2026-12-28",
+      "n_linhas": 3337,
+      "duplicatas_indice": 0,
+      "nans_valor": 0,
+      "precos_nao_positivos": 0,
+      "lacunas_dias_corridos": 0,
+      "exemplos_lacunas": [],
+      "high_menor_que_low": 0,
+      "close_fora_hl": 0,
+      "limiar_salto_pct": 30.0,
+      "n_saltos_extremos": 17,
+      "maiores_saltos": [
+        {
+          "data": "2017-12-14",
+          "retorno_pct": 83.47
+        },
+        {
+          "data": "2023-07-13",
+          "retorno_pct": 73.08
+        },
+        {
+          "data": "2021-01-30",
+          "retorno_pct": 56.01
+        },
+        {
+          "data": "2017-12-29",
+          "retorno_pct": 54.77
+        },
+        {
+          "data": "2017-12-21",
+          "retorno_pct": 53.75
+        },
+        {
+          "data": "2017-12-12",
+          "retorno_pct": 48.41
+        },
+        {
+          "data": "2020-12-23",
+          "retorno_pct": -42.33
+        },
+        {
+          "data": "2021-04-05",
+          "retorno_pct": 42.33
+        },
+        {
+          "data": "2020-11-21",
+          "retorno_pct": 39.71
+        },
+        {
+          "data": "2020-11-23",
+          "retorno_pct": 38.38
+        },
+        {
+          "data": "2018-09-20",
+          "retorno_pct": 37.99
+        },
+        {
+          "data": "2021-04-10",
+          "retorno_pct": 34.64
+        },
+        {
+          "data": "2025-03-02",
+          "retorno_pct": 34.07
+        },
+        {
+          "data": "2020-03-12",
+          "retorno_pct": -32.9
+        },
+        {
+          "data": "2021-05-19",
+          "retorno_pct": -32.72
+        }
+      ],
+      "primeira_data_indicadores_completos": "2018-05-30",
+      "arquivo": "data/raw/xrp_usd.csv",
+      "sha256": "6980b95f4aeb7fb91b797bf2e24d68a8f1502641d060fee2c7de7bc659e8120f"
+    },
+    "LTC-USD": {
+      "simbolo": "LTC-USD",
+      "tipo": "preco",
+      "inicio": "2014-09-17",
+      "fim": "2026-12-28",
+      "n_linhas": 4486,
+      "duplicatas_indice": 0,
+      "nans_valor": 0,
+      "precos_nao_positivos": 0,
+      "lacunas_dias_corridos": 0,
+      "exemplos_lacunas": [],
+      "high_menor_que_low": 0,
+      "close_fora_hl": 0,
+      "limiar_salto_pct": 30.0,
+      "n_saltos_extremos": 13,
+      "maiores_saltos": [
+        {
+          "data": "2017-03-30",
+          "retorno_pct": 66.77
+        },
+        {
+          "data": "2017-12-12",
+          "retorno_pct": 47.6
+        },
+        {
+          "data": "2017-12-11",
+          "retorno_pct": 44.09
+        },
+        {
+          "data": "2015-06-16",
+          "retorno_pct": 42.53
+        },
+        {
+          "data": "2015-07-10",
+          "retorno_pct": -40.22
+        },
+        {
+          "data": "2020-03-12",
+          "retorno_pct": -36.18
+        },
+        {
+          "data": "2021-05-19",
+          "retorno_pct": -35.67
+        },
+        {
+          "data": "2017-04-05",
+          "retorno_pct": 33.83
+        },
+        {
+          "data": "2018-02-14",
+          "retorno_pct": 33.72
+        },
+        {
+          "data": "2017-06-17",
+          "retorno_pct": 33.46
+        },
+        {
+          "data": "2017-09-14",
+          "retorno_pct": -32.63
+        },
+        {
+          "data": "2017-05-03",
+          "retorno_pct": 32.39
+        },
+        {
+          "data": "2019-02-08",
+          "retorno_pct": 30.83
+        }
+      ],
+      "primeira_data_indicadores_completos": "2015-04-07",
+      "arquivo": "data/raw/ltc_usd.csv",
+      "sha256": "52b2ffade425b7698dc726ff619d04c618c5d7ef6703122a77cfe2c1cda67e83"
+    },
+    "^SP500TR": {
+      "simbolo": "^SP500TR",
+      "tipo": "preco",
+      "inicio": "2014-09-02",
+      "fim": "2026-12-29",
+      "n_linhas": 3100,
+      "duplicatas_indice": 0,
+      "nans_valor": 0,
+      "precos_nao_positivos": 0,
+      "lacunas_dias_corridos": 0,
+      "exemplos_lacunas": [],
+      "high_menor_que_low": 0,
+      "close_fora_hl": 0,
+      "limiar_salto_pct": 8.0,
+      "n_saltos_extremos": 5,
+      "maiores_saltos": [
+        {
+          "data": "2020-03-16",
+          "retorno_pct": -11.98
+        },
+        {
+          "data": "2025-04-09",
+          "retorno_pct": 9.52
+        },
+        {
+          "data": "2020-03-12",
+          "retorno_pct": -9.49
+        },
+        {
+          "data": "2020-03-24",
+          "retorno_pct": 9.39
+        },
+        {
+          "data": "2020-03-13",
+          "retorno_pct": 9.32
+        }
+      ],
+      "primeira_data_indicadores_completos": null,
+      "arquivo": "data/raw/idx_sp500tr.csv",
+      "sha256": "56d1f47062d28dc4911c365e4839ebe410e582c12e882c3541b415a168448bb3"
+    },
+    "DTB3": {
+      "simbolo": "DTB3",
+      "tipo": "taxa",
+      "inicio": "2014-09-01",
+      "fim": "2026-12-28",
+      "n_linhas": 3216,
+      "duplicatas_indice": 0,
+      "nans_valor": 136,
+      "valores_negativos": 8,
+      "min_pct_aa": -0.05,
+      "max_pct_aa": 5.36,
+      "dias_sem_cotacao_calendario": 1286,
+      "exemplos_nans_originais": [
+        "2014-09-01",
+        "2014-10-13",
+        "2014-11-11",
+        "2014-11-27",
+        "2014-12-25",
+        "2015-01-01",
+        "2015-01-19",
+        "2015-02-16",
+        "2015-05-25",
+        "2015-07-03"
+      ],
+      "arquivo": "data/raw/dtb3.csv",
+      "sha256": "33e100a9b952657617a3064b1266019d10910d958b6c03a9c3d2bcc135271d28"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Roadmap — Medias_Bitcoin2026 (GSD)
+
+> Repositório público: `https://github.com/Pdrod09/btc-trend-strategy-v1`
+> Nível de profundidade da pesquisa: **Pesquisa Estendida** (núcleo congelado + exploratórios separados).
+> Política de execução: **pausar ao fim de cada etapa com sugestões de profundidade do modelo Gemini para a próxima etapa**.
+
+| Fase | Etapa do Prompt | Objetivo | Entregáveis Principais | Gate | Status |
+|------|-----------------|----------|------------------------|------|--------|
+| 0 | Setup GSD | Estruturar `.planning/` e alinhar ambiguidades | `.planning/{PROJECT,config,REQUIREMENTS,ROADMAP,STATE}.md` | Alinhado | **CONCLUÍDA** |
+| 1 | Etapa 1 | Repo GitHub, `.venv`, coleta e auditoria de dados | `data/raw/*`, `src/dados.py`, `audit_manifest.json` | Pausa + profundidade | **CONCLUÍDA** |
+| 2 | Etapa 2 | Registro da especificação congelada | `especificacao.md` (datada, antes de resultados) | Pausa + profundidade | Pendente |
+| 3 | Etapa 3 | Implementação modular (`codebase-design` + `ponytail`) | `src/{dados,sinais,posicao,backtest,metricas,estatistica}.py`, `requirements.txt`, `README.md` | Pausa + profundidade | Pendente |
+| 4 | Etapa 4 | Testes automatizados de causalidade, custos e bootstrap | `tests/test_*.py` com cobertura >= 80% | **STOP obrigatório** | Pendente |
+| 5 | Etapa 5 | Walk-forward principal e benchmarks | Saídas do WF principal, métricas brutas/líquidas | Pausa + profundidade | Pendente |
+| 6 | Etapa 6 | Análises secundárias *ceteris paribus* + altcoins + exploratórios | Variantes + `registro_de_testes.csv` | Pausa + profundidade | Pendente |
+| 7 | Etapa 7 | Inferência estatística (NW, Bootstrap, SPA, DSR) | Tabelas estatísticas e matrizes `MMc × MMl` | Pausa + profundidade | Pendente |
+| 8 | Etapa 8 | Gráficos PNG e `relatorio.pdf` em português UTF-8 | `outputs/fig_*.png`, tabela única, `relatorio.pdf` | Pausa + profundidade | Pendente |
+| 9 | Etapa 9 | Paper trading condicional (se critério atendido) | `paper_trading/` ou justificativa documentada | Pausa final | Pendente |

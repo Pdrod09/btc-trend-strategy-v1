@@ -1,0 +1,27 @@
+{
+  "project_name": "Medias_Bitcoin2026",
+  "source_prompt": "prompt_pesquisa_tendencia_bitcoin_final.md",
+  "workflow": {
+    "mode": "interactive_pause_each_phase",
+    "pause_after_every_phase": true,
+    "provide_depth_suggestions": true,
+    "require_approval_after_tests": true,
+    "freeze_spec_before_results": true
+  },
+  "code_style": {
+    "architecture_principles": "codebase-design (deep modules, clean seams, pure functions)",
+    "simplicity_principles": "ponytail (YAGNI, stdlib/existing deps first, minimal code)",
+    "test_framework": "pytest",
+    "min_coverage_pct": 80
+  },
+  "research": {
+    "assets_primary": ["BTC-USD"],
+    "assets_external": ["ETH-USD", "XRP-USD", "LTC-USD"],
+    "benchmark_equity": "^SP500TR",
+    "risk_free_fred": "DTB3",
+    "default_cost_one_way": 0.0015,
+    "vt_target_vol": 0.40,
+    "bootstrap_reps": 10000,
+    "bootstrap_seed": 42
+  }
+}
