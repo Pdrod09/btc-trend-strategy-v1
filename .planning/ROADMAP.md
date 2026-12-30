@@ -9,7 +9,7 @@
 | 0 | Setup GSD | Estruturar `.planning/` e alinhar ambiguidades | `.planning/{PROJECT,config,REQUIREMENTS,ROADMAP,STATE}.md` | Alinhado | **CONCLUÍDA** |
 | 1 | Etapa 1 | Repo GitHub, `.venv`, coleta e auditoria de dados | `data/raw/*`, `src/dados.py`, `audit_manifest.json` | Pausa + profundidade | **CONCLUÍDA** |
 | 2 | Etapa 2 | Registro da especificação congelada | `especificacao.md` (datada, antes de resultados) | Pausa + profundidade | **CONCLUÍDA** |
-| 3 | Etapa 3 | Implementação modular (`codebase-design` + `ponytail`) | `src/{dados,sinais,posicao,backtest,metricas,estatistica}.py`, `requirements.txt`, `README.md` | Pausa + profundidade | Pendente |
+| 3 | Etapa 3 | Implementação modular (`codebase-design` + `ponytail`) | `src/{dados,sinais,posicao,backtest,metricas,estatistica}.py`, `requirements.txt`, `README.md` | Pausa + profundidade | **CONCLUÍDA** |
 | 4 | Etapa 4 | Testes automatizados de causalidade, custos e bootstrap | `tests/test_*.py` com cobertura >= 80% | **STOP obrigatório** | Pendente |
 | 5 | Etapa 5 | Walk-forward principal e benchmarks | Saídas do WF principal, métricas brutas/líquidas | Pausa + profundidade | Pendente |
 | 6 | Etapa 6 | Análises secundárias *ceteris paribus* + altcoins + exploratórios | Variantes + `registro_de_testes.csv` | Pausa + profundidade | Pendente |

@@ -1,15 +1,17 @@
 # Project State — Medias_Bitcoin2026
 
 ## Posição Atual
-- **Fase atual**: **Fase 2 concluída** → aguardando confirmação para iniciar **Fase 3 (Implementação modular)**.
+- **Fase atual**: **Fase 3 concluída** → aguardando confirmação para iniciar **Fase 4 (Testes automatizados — STOP obrigatório após passar)**.
 - **Repositório**: `https://github.com/Pdrod09/btc-trend-strategy-v1` (público, `origin` configurado).
-- **Especificação**: `especificacao.md` congelada em `2026-12-29` (nenhum backtest executado ainda).
+- **Especificação**: `especificacao.md` congelada em `2026-12-29` (commit `2f96db8`).
+- **Resultados de desempenho**: **nenhum executado ainda**.
 - **Nível de pesquisa**: **Pesquisa Estendida** (núcleo congelado + 3 extensões exploratórias pré-registradas).
 - **Última atualização**: 2026-12-29
 
-## Resumo Congelado
-- **Data final comum**: `2026-12-28` (`2026*` parcial).
-- **Aniversário anual do walk-forward**: **`07/04`** (`2015-04-07` início treino; `2018-04-07` início OOS; 9 janelas OOS).
-- **Treino**: 3 anos, cada par começando em caixa, VT 40%, custo 0,15%, seleção por Sharpe líquido nas datas do `^SP500TR`.
-- **Execução**: decisão em `t`, drift até `t+1`, custo sobre `|Δw|` em `t+1`, rendimento a partir de `t+2`.
-- **Convenções**: `sinal(0)=0` mantém estado; `sigma_t` = std amostral (`ddof=1`) de 30 retornos simples × `sqrt(365)`; Kelly = janela `[t-364, t]`, `ddof=1`, `<90` dias → `0`.
+## Módulos Implementados (`src/`)
+- `dados.py`: coleta, auditoria SHA-256, `DTB3` diário, composição S&P 500.
+- `sinais.py`: SMA/EMA (`adjust=False`), cruzamento + direção, persistência 3d, máquina de estado, grade 30 pares.
+- `posicao.py`: VT 40% (`30d`, `ddof=1`, `√365`), fixo 100%, Kelly fracionário.
+- `backtest.py`: motor causal único (execução `t+1`, drift exato, custo `|Δw|`), walk-forward com herança, corte fixo, ensemble com netting, altcoins.
+- `metricas.py`: CAGR (`365,25`), vol (`√252`), drawdown (S&P 500 e diário), Sharpe, Sortino (todos N), Calmar, giro e arrasto.
+- `estatistica.py`: Newey-West (1994), bootstrap estacionário pareado (Politis & Romano), SPA de Hansen (2005), DSR (`N` bruto e `N_efetivo`).
