@@ -385,17 +385,7 @@ def _construir_pdf(
     pdf.cell(0, 5.5, "Repositório: https://github.com/Pdrod09/btc-trend-strategy-v1", align="C", new_x="LMARGIN", new_y="NEXT")
     pdf.ln(10)
 
-    # Caixa de veredito executivo
-    pdf.set_fill_color(240, 244, 249)
-    pdf.set_draw_color(20, 48, 84)
-    pdf.rect(14, pdf.get_y(), 182, 46, style="DF")
-    pdf.set_xy(18, pdf.get_y() + 4)
-    pdf.set_font("DejaVu", "B", 10.5)
-    pdf.set_text_color(20, 48, 84)
-    pdf.cell(0, 6, "Resumo Executivo e Vereditos Formais (OOS)", new_x="LMARGIN", new_y="NEXT")
-    pdf.set_x(18)
-    pdf.set_font("DejaVu", "", 9.0)
-    pdf.set_text_color(25, 25, 25)
+    # Caixa de veredito executivo (altura calculada dinamicamente)
     v = res_e7["vereditos"]
     resumo_txt = (
         f"• Pergunta central: há evidência insuficiente de retorno além da exposição simples ao BTC após custos (0,15%).\n"
@@ -405,8 +395,36 @@ def _construir_pdf(
         f"• H4 (confirmação melhora Sharpe): REJEITADA — ΔSharpe = {_fmt_num(v['H4']['diff_sharpe'])}, IC 90% = [{_fmt_num(v['H4']['ic90'][0])}; {_fmt_num(v['H4']['ic90'][1])}].\n"
         f"• Paper trading: modelo principal não passou; WF_CruzamentoPuro_VT40_015 (Sharpe 0,766) superou os 3 benchmarks numericamente, sem significância estatística — será implementado na Etapa 9 marcado como EXPLORATÓRIO."
     )
-    pdf.multi_cell(174, 4.9, resumo_txt)
-    pdf.ln(10)
+    box_x = 12.0
+    box_w = 186.0
+    pad_x = 5.0
+    pad_top = 4.5
+    pad_bottom = 4.5
+    titulo_h = 6.5
+    gap_titulo = 1.5
+    linha_h = 4.9
+    texto_w = box_w - 2 * pad_x
+
+    pdf.set_font("DejaVu", "", 9.0)
+    linhas_resumo = pdf.multi_cell(texto_w, linha_h, resumo_txt, dry_run=True, output="LINES")
+    box_h = pad_top + titulo_h + gap_titulo + len(linhas_resumo) * linha_h + pad_bottom
+    box_y = pdf.get_y()
+
+    pdf.set_fill_color(240, 244, 249)
+    pdf.set_draw_color(20, 48, 84)
+    pdf.set_line_width(0.35)
+    pdf.rect(box_x, box_y, box_w, box_h, style="DF")
+
+    pdf.set_xy(box_x + pad_x, box_y + pad_top)
+    pdf.set_font("DejaVu", "B", 10.5)
+    pdf.set_text_color(20, 48, 84)
+    pdf.cell(texto_w, titulo_h, "Resumo Executivo e Vereditos Formais (OOS)", new_x="LMARGIN", new_y="NEXT")
+
+    pdf.set_xy(box_x + pad_x, box_y + pad_top + titulo_h + gap_titulo)
+    pdf.set_font("DejaVu", "", 9.0)
+    pdf.set_text_color(25, 25, 25)
+    pdf.multi_cell(texto_w, linha_h, resumo_txt)
+    pdf.set_y(box_y + box_h + 6.0)
 
     # --- 1. Introdução ---
     pdf.secao("1. Introdução")
