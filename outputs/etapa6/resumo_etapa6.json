@@ -1,0 +1,33 @@
+{
+  "n_total_registros": 81,
+  "corte_fixo_par_escolhido": [
+    15,
+    50
+  ],
+  "corte_fixo_sharpe_treino": 1.7146010529523286,
+  "algum_modelo_supera_3_benchmarks": true,
+  "modelos_que_superam_3_benchmarks": [
+    {
+      "nome": "WF_CruzamentoPuro_VT40_015",
+      "inicio": "2018-04-07",
+      "fim": "2026-12-28",
+      "sharpe_modelo": 0.7663058099214357,
+      "sharpe_btc_bh": 0.6362332755009373,
+      "sharpe_sp500": 0.6608428983277033,
+      "sharpe_btc_vt40": 0.5316418937341396,
+      "diff_vs_vt40": 0.2346639161872961,
+      "supera_todos_3": true
+    },
+    {
+      "nome": "Ensemble_30Pares_VT40_015",
+      "inicio": "2018-04-07",
+      "fim": "2026-12-28",
+      "sharpe_modelo": 0.6945713721034934,
+      "sharpe_btc_bh": 0.6362332755009373,
+      "sharpe_sp500": 0.6608428983277033,
+      "sharpe_btc_vt40": 0.5316418937341396,
+      "diff_vs_vt40": 0.1629294783693538,
+      "supera_todos_3": true
+    }
+  ]
+}

@@ -12,7 +12,7 @@
 | 3 | Etapa 3 | Implementação modular (`codebase-design` + `ponytail`) | `src/{dados,sinais,posicao,backtest,metricas,estatistica}.py`, `requirements.txt`, `README.md` | Pausa + profundidade | **CONCLUÍDA** |
 | 4 | Etapa 4 | Testes automatizados de causalidade, custos e bootstrap | `tests/test_*.py` (32/32, 91% cobertura) | STOP aprovado | **CONCLUÍDA** |
 | 5 | Etapa 5 | Walk-forward principal e benchmarks | `scripts/run_etapa5.py`, `outputs/etapa5/*` | Pausa + profundidade | **CONCLUÍDA** |
-| 6 | Etapa 6 | Análises secundárias *ceteris paribus* + altcoins + exploratórios | Variantes + `registro_de_testes.csv` | Pausa + profundidade | Pendente |
+| 6 | Etapa 6 | Análises secundárias *ceteris paribus* + altcoins + exploratórios | `scripts/run_etapa6.py`, `outputs/etapa6/*`, `registro_de_testes.csv` (**81 execuções**) | Pausa + profundidade | **CONCLUÍDA** |
 | 7 | Etapa 7 | Inferência estatística (NW, Bootstrap, SPA, DSR) | Tabelas estatísticas e matrizes `MMc × MMl` | Pausa + profundidade | Pendente |
 | 8 | Etapa 8 | Gráficos PNG e `relatorio.pdf` em português UTF-8 | `outputs/fig_*.png`, tabela única, `relatorio.pdf` | Pausa + profundidade | Pendente |
-| 9 | Etapa 9 | Paper trading condicional (se critério atendido) | `paper_trading/` ou justificativa documentada | Pausa final | Pendente |
+| 9 | Etapa 9 | Paper trading condicional (se critério atendido) | `paper_trading/` (`WF_CruzamentoPuro_VT40_015` **EXPLORATÓRIA**) | Pausa final | Pendente |
